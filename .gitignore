@@ -1,0 +1,45 @@
+# Keil MDK-ARM build outputs & user-specific files
+firmware/MDK-ARM/Obj/
+firmware/MDK-ARM/List/
+firmware/MDK-ARM/Listings/
+firmware/MDK-ARM/Objects/
+*.axf
+*.build_log.htm
+*.crf
+*.d
+*.dep
+*.htm
+*.iex
+*.lnp
+*.lst
+*.map
+*.o
+*.plg
+*.sct
+*.tra
+*.uvguix.*
+*.uvopt
+*.bak
+*.Bak
+*.saved_uv4
+JLinkLog.txt
+
+# Compiled binaries (keep firmware/releases/*.hex tracked explicitly if needed)
+*.bin
+*.elf
+*.hex
+!firmware/releases/*.hex
+
+# OS & Editor temporary files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# Office temporary lock files
+~$*.doc
+~$*.docx
